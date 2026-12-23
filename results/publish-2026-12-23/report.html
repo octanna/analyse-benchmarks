@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Analyse Plugin Benchmark</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --fg: light-dark(#0f172a, #f4f6f8);
+  --text: light-dark(#334155, #d5dae1);
+  --muted: light-dark(#64748b, #97a1ae);
+  --track: light-dark(#f1f3f6, #1c232b);
+  --bar: light-dark(#c9ced6, #46505c);
+  --brand: light-dark(#157396, #5cc2e8);
+}
+body { margin: 0; background: light-dark(#fff, #11161c); color: var(--text); font: 15px/1.5 "Beausite Classic", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 16px 16px 40px; }
+header { background: #082e3d; color: #f8fdfe; border-radius: 12px; padding: 32px 24px; }
+header .mark { color: #8ed5ee; font-weight: 600; margin: 0 0 20px; }
+h1 { font-size: clamp(28px, 6vw, 40px); line-height: 1.12; letter-spacing: -.02em; margin: 0; }
+header h1 + p { margin: 12px 0 0; }
+h2 { color: var(--fg); font-size: 20px; letter-spacing: -.01em; margin: 40px 0 4px; }
+section > p { margin: 0; font-size: 14px; color: var(--muted); }
+ol { list-style: none; padding: 0; margin: 14px 0 0; display: grid; gap: 12px; }
+li { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; align-items: baseline; }
+b { font-weight: 600; color: var(--fg); text-align: right; font-variant-numeric: tabular-nums; }
+small { font-weight: 400; color: var(--muted); margin-left: 8px; }
+li div { grid-column: 1 / -1; position: relative; height: 8px; border-radius: 4px; background: var(--track); }
+u { position: absolute; inset: 0 auto 0 0; border-radius: 4px; background: var(--bar); }
+i { position: absolute; top: 3px; height: 2px; background: var(--muted); }
+.me span, .me b { color: var(--brand); font-weight: 600; }
+.me u { background: var(--brand); }
+.base span { color: var(--muted); }
+a { color: var(--brand); }
+footer { margin-top: 40px; font-size: 14px; }
+</style>
+<main>
+<header>
+<p class="mark">Analyse</p>
+<h1>Analyse starts in 40 milliseconds, the fastest of the 5 plugins tested</h1>
+<p>With 200 players online, the server still held a full 20 TPS in every run.</p>
+</header>
+<section><h2>Startup</h2><p>How long the plugin takes to turn on.</p><ol><li class="me"><span>Analyse</span><b>40 ms</b><div><u style="width:2.12%"></u></div></li><li class=""><span>PlayTime</span><b>203 ms</b><div><u style="width:10.66%"></u></div></li><li class=""><span>PlayerStats</span><b>463 ms</b><div><u style="width:24.28%"></u></div></li><li class=""><span>analyse.net</span><b>885 ms</b><div><u style="width:46.40%"></u></div></li><li class=""><span>Plan</span><b>1,908 ms</b><div><u style="width:100.00%"></u></div></li></ol></section><section><h2>Download size</h2><ol><li class="me"><span>Analyse</span><b>0.09 MB</b><div><u style="width:0.60%"></u></div></li><li class=""><span>PlayTime</span><b>0.22 MB</b><div><u style="width:1.17%"></u></div></li><li class=""><span>PlayerStats</span><b>1.42 MB</b><div><u style="width:7.49%"></u></div></li><li class=""><span>analyse.net</span><b>3.95 MB</b><div><u style="width:20.87%"></u></div></li><li class=""><span>Plan</span><b>18.90 MB</b><div><u style="width:100.00%"></u></div></li></ol></section><section><h2>Data sent per run</h2><ol><li class=""><span>Plan</span><b>None</b><div><u style="width:0.00%"></u></div></li><li class=""><span>PlayerStats</span><b>None</b><div><u style="width:0.00%"></u></div></li><li class=""><span>PlayTime</span><b>None</b><div><u style="width:0.00%"></u></div></li><li class="me"><span>Analyse</span><b>70 KB</b><div><u style="width:42.46%"></u></div></li><li class=""><span>analyse.net</span><b>166 KB</b><div><u style="width:100.00%"></u></div></li></ol></section><section><h2>Tick time</h2><p>A server starts to lag above 50 ms. The lines show the range across runs.</p><ol><li class="me"><span>Analyse</span><b>16.4 ms<small>12.7 ms to 19.4 ms</small></b><div><u style="width:57.07%"></u><i style="left:44.37%;width:23.30%"></i></div></li><li class=""><span>analyse.net</span><b>13.3 ms<small>12.4 ms to 22.0 ms</small></b><div><u style="width:46.25%"></u><i style="left:43.36%;width:33.54%"></i></div></li><li class=""><span>Plan</span><b>13.4 ms<small>12.2 ms to 19.8 ms</small></b><div><u style="width:46.62%"></u><i style="left:42.59%;width:26.32%"></i></div></li><li class=""><span>PlayerStats</span><b>18.3 ms<small>12.9 ms to 21.9 ms</small></b><div><u style="width:63.87%"></u><i style="left:44.96%;width:31.31%"></i></div></li><li class=""><span>PlayTime</span><b>14.1 ms<small>13.6 ms to 28.7 ms</small></b><div><u style="width:49.21%"></u><i style="left:47.28%;width:52.72%"></i></div></li><li class="base"><span>No plugin</span><b>12.8 ms<small>12.2 ms to 20.1 ms</small></b><div><u style="width:44.77%"></u><i style="left:42.44%;width:27.83%"></i></div></li></ol></section><section><h2>CPU cores used</h2><p>Whole server.</p><ol><li class="me"><span>Analyse</span><b>1.35<small>1.17 to 1.52</small></b><div><u style="width:72.65%"></u><i style="left:63.25%;width:18.80%"></i></div></li><li class=""><span>analyse.net</span><b>1.22<small>1.15 to 1.66</small></b><div><u style="width:65.51%"></u><i style="left:61.72%;width:27.66%"></i></div></li><li class=""><span>Plan</span><b>1.22<small>1.14 to 1.54</small></b><div><u style="width:65.74%"></u><i style="left:61.51%;width:21.35%"></i></div></li><li class=""><span>PlayerStats</span><b>1.44<small>1.18 to 1.58</small></b><div><u style="width:77.70%"></u><i style="left:63.68%;width:21.35%"></i></div></li><li class=""><span>PlayTime</span><b>1.30<small>1.22 to 1.86</small></b><div><u style="width:70.12%"></u><i style="left:65.51%;width:34.49%"></i></div></li><li class="base"><span>No plugin</span><b>1.16<small>1.09 to 1.53</small></b><div><u style="width:62.62%"></u><i style="left:58.52%;width:23.68%"></i></div></li></ol></section><section><h2>Memory</h2><p>Whole server.</p><ol><li class="me"><span>Analyse</span><b>556 MB<small>554 MB to 557 MB</small></b><div><u style="width:98.15%"></u><i style="left:97.81%;width:0.62%"></i></div></li><li class=""><span>analyse.net</span><b>560 MB<small>556 MB to 563 MB</small></b><div><u style="width:98.84%"></u><i style="left:98.23%;width:1.11%"></i></div></li><li class=""><span>Plan</span><b>562 MB<small>557 MB to 566 MB</small></b><div><u style="width:99.17%"></u><i style="left:98.36%;width:1.64%"></i></div></li><li class=""><span>PlayerStats</span><b>561 MB<small>558 MB to 561 MB</small></b><div><u style="width:99.01%"></u><i style="left:98.54%;width:0.61%"></i></div></li><li class=""><span>PlayTime</span><b>557 MB<small>554 MB to 560 MB</small></b><div><u style="width:98.38%"></u><i style="left:97.77%;width:1.21%"></i></div></li><li class="base"><span>No plugin</span><b>554 MB<small>553 MB to 557 MB</small></b><div><u style="width:97.75%"></u><i style="left:97.63%;width:0.71%"></i></div></li></ol></section>
+<section><h2>How we tested</h2><p>Paper 1.21.11 with 4 CPU cores and 3 GB of memory. Each plugin ran alone with default settings. 200 bots, 5 runs per plugin, 119 seconds measured per run. Run on a Fly.io server (AMD EPYC), five plugins in shuffled order. Analyse 0.3.2, analyse.net 2.0.0, Plan 5.9 build 3983, PlayerStats 2.5, PlayTime 3.4.1.</p></section>
+<footer><a href="https://www.useanalyse.com/blog/plugin-benchmark">Read the post</a> · <a href="https://github.com/octanna/analyse-benchmarks">Run it yourself</a></footer>
+</main>

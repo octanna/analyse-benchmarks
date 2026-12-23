@@ -1,0 +1,13 @@
+# Benchmark config: the shipped defaults, except the endpoint points at the
+# local mock ingest and the update check is off (the network is offline).
+api-key: "bench-local-key-not-real"
+endpoint: "https://ingest.mock:8443/api/v1/ingest"
+batch-interval-seconds: 10
+max-batch-size: 100
+log-level: "INFO"
+send-ip-for-country: true
+default-referrer: ""
+update-check:
+  enabled: false
+  period-hours: 24
+  notify-on-join: true

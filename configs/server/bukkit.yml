@@ -1,0 +1,5 @@
+# Only the settings that differ from Paper defaults.
+settings:
+  # All bots share one IP, so the per-IP join throttle must be off.
+  connection-throttle: -1
+  query-plugins: false

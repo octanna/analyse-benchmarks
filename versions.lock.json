@@ -1,0 +1,61 @@
+{
+  "minecraft": "1.21.11",
+  "paper": {
+    "build": 133,
+    "file": "paper-1.21.11-133.jar",
+    "url": "https://fill-data.papermc.io/v1/objects/2b1e11c038d4ea44d7932c3bbd00c41b120f7e5b7824dd008fdc4dd18e5e8db1/paper-1.21.11-133.jar",
+    "sha256": "2b1e11c038d4ea44d7932c3bbd00c41b120f7e5b7824dd008fdc4dd18e5e8db1"
+  },
+  "plugins": {
+    "analyse": {
+      "name": "Analyse (Paper)",
+      "version": "0.3.2",
+      "source": "https://useanalyse.com/download",
+      "file": "analyse-paper-0.3.2.jar",
+      "url": "https://useanalyse.com/api/download/paper",
+      "sha256": "46593b750c398ad6c96030f8918500e1327e14afaecbab12bf428ba6835d7885",
+      "note": "The download URL always serves the latest release. scripts/pin-analyse.sh re-pins it."
+    },
+    "analysenet": {
+      "name": "Analyse by analyse.net (VertCode Development)",
+      "version": "2.0.0",
+      "source": "https://games.analyse.net/downloads",
+      "file": "analysenet-paper-2.0.0.jar",
+      "url": "https://games.analyse.net/downloads/minecraft-plugin/2.0.0/analyse-paper-2.0.0.jar",
+      "sha256": "26159e8de7f9040dc7e209cb348d800fd216f90f518d50c6f9fb373879149572"
+    },
+    "plan": {
+      "name": "Plan | Player Analytics",
+      "version": "5.9 build 3983",
+      "source": "https://github.com/plan-player-analytics/Plan/releases/tag/5.9.3983",
+      "file": "Plan-5.9-build-3983.jar",
+      "url": "https://github.com/plan-player-analytics/Plan/releases/download/5.9.3983/Plan-5.9-build-3983.jar",
+      "sha256": "16c031eb4353dd66c4eff5bdb0ca8abe45df82f5d16d0df8ad489940efa31026"
+    },
+    "playerstats": {
+      "name": "PlayerStats (Artemis_the_gr8)",
+      "version": "2.5",
+      "source": "https://www.spigotmc.org/resources/playerstats.102347/",
+      "file": "PlayerStats-102347-601065.jar",
+      "url": "https://api.spiget.org/v2/resources/102347/versions/601065/download/proxy",
+      "sha256": "10de6d5bd0f0e55fa00685e0ade880609a9066cf227a5d9185a264c0186a7197"
+    },
+    "playtime": {
+      "name": "PlayTime (PCPSells)",
+      "version": "3.4.1",
+      "source": "https://www.spigotmc.org/resources/44852/",
+      "file": "PlayTime-44852-636668.jar",
+      "url": "https://api.spiget.org/v2/resources/44852/versions/636668/download/proxy",
+      "sha256": "8c28b4eb9a75dddcdbcdfe4ff14cb41eb313d5d7a78e0294602f1d8b69865bfa"
+    }
+  },
+  "images": {
+    "jre": "eclipse-temurin:25-jre@sha256:daac5882d913911e9e6a8636545b89fa774963a97a2f18f57825d288246ff15a",
+    "maven": "maven:3.9-eclipse-temurin-21@sha256:99e61abcff91a9b1333463bd8451fb18495d6eba9250ac66a338b518f8278320",
+    "node": "node:22-bookworm-slim@sha256:c88745c2d38bc82ba20d2bdfdb18423b1d2b8968dbcfc6dbae140044ed14b31e",
+    "python": "python:3.12-slim@sha256:d348349087e79cfc52b4a3eda389c62ff9cee8f71f01cafb9e0f4e3e7eb70c14"
+  },
+  "bots": {
+    "mineflayer": "4.39.1"
+  }
+}

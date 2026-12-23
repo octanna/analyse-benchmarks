@@ -1,0 +1,16 @@
+name: BenchProbe
+version: "1.0.0"
+main: net.analyse.bench.probe.BenchProbe
+api-version: "1.21"
+description: Benchmark measurement probe (not for production use)
+# Enable before every plugin under test so their enable time can be measured
+# as the gap between our PluginEnableEvent and theirs.
+loadbefore: [Analyse, Plan, PlayerStats, PlayTime]
+commands:
+  probe:
+    description: Benchmark probe control
+    usage: /probe <phase|snapshot|gc|flush> [arg]
+    permission: benchprobe.control
+permissions:
+  benchprobe.control:
+    default: op

@@ -1,0 +1,24 @@
+# analyse.net plugin 2.0.0, benchmark config. The shipped defaults, except:
+#  - endpoint points at the local mock API (mock-ingest/server.py), not gateway.analyse.net
+#  - api-key is a made-up key in the plugin's format. The mock accepts any key;
+#    no real analyse.net account or data is involved.
+api-key: "ag_live_benchmark_local_mock_not_real"
+endpoint: "https://ingest.mock:8443"
+
+deployment:
+  name: ""
+  group: ""
+
+delivery: batched
+flush-interval-seconds: 5
+
+payment-currency: "USD"
+
+collect:
+  tps:
+    enabled: true
+    every-seconds: 60
+  commands:
+    enabled: true
+  chat:
+    enabled: false

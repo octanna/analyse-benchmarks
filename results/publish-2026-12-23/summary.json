@@ -1,0 +1,1417 @@
+{
+  "load": {
+    "analyse/200": {
+      "runs": 5,
+      "measure_s": {
+        "median": 119.0,
+        "min": 119.0,
+        "max": 119.0
+      },
+      "avg_online": {
+        "median": 194.2,
+        "min": 193.2,
+        "max": 194.5
+      },
+      "tps": {
+        "median": 20.19327731092437,
+        "min": 20.18487394957983,
+        "max": 20.193447003756336
+      },
+      "mspt_mean": {
+        "median": 16.363478152309614,
+        "min": 12.721634887593671,
+        "max": 19.402317519766957
+      },
+      "mspt_p50": {
+        "median": 13.854,
+        "min": 11.816500000000001,
+        "max": 18.022
+      },
+      "mspt_p95": {
+        "median": 27.439800000000005,
+        "min": 17.545,
+        "max": 32.6208
+      },
+      "mspt_p99": {
+        "median": 39.25076000000001,
+        "min": 24.069889999999997,
+        "max": 53.545680000000004
+      },
+      "mspt_max": {
+        "median": 76.851,
+        "min": 51.663,
+        "max": 149.535
+      },
+      "ticks_over_50ms": {
+        "median": 7,
+        "min": 1,
+        "max": 30
+      },
+      "cpu_cores": {
+        "median": 1.3492436974789916,
+        "min": 1.174705882352941,
+        "max": 1.5239495798319327
+      },
+      "main_cpu_cores": {
+        "median": 0.5622910306722689,
+        "min": 0.4755537483508265,
+        "max": 0.6365759323529412
+      },
+      "alloc_mb_s": {
+        "median": 71.66300712605043,
+        "min": 70.50298157983192,
+        "max": 74.10033818771588
+      },
+      "heap_used_avg_mb": {
+        "median": 1258.5121632,
+        "min": 1240.2138488666665,
+        "max": 1273.3980627333333
+      },
+      "heap_after_gc_mb": {
+        "median": 555.810024,
+        "min": 553.896952,
+        "max": 557.403248
+      },
+      "gc_count": {
+        "median": 11,
+        "min": 7,
+        "max": 13
+      },
+      "gc_ms": {
+        "median": 223,
+        "min": 193,
+        "max": 327
+      },
+      "threads": {
+        "median": 36,
+        "min": 35,
+        "max": 37
+      },
+      "plugin_threads": {
+        "median": 3,
+        "min": 3,
+        "max": 3
+      },
+      "plugin_thread_cpu_ms_s": {
+        "median": 1.8055604201680673,
+        "min": 1.4844026890756303,
+        "max": 2.5065453781512606
+      },
+      "plugin_thread_alloc_mb_s": {
+        "median": 0.016879193277310925,
+        "min": 0.015445243697478992,
+        "max": 0.01855314285714286
+      },
+      "plugin_disk_bytes": {
+        "median": 458,
+        "min": 458,
+        "max": 458
+      },
+      "plugin_disk_files": {
+        "median": 2,
+        "min": 2,
+        "max": 2
+      },
+      "world_bytes": {
+        "median": 20055476,
+        "min": 19737853,
+        "max": 20143262
+      },
+      "ingest_requests_steady": {
+        "median": 59,
+        "min": 54,
+        "max": 65
+      },
+      "ingest_http_bytes_steady": {
+        "median": 31980,
+        "min": 29740,
+        "max": 35138
+      },
+      "ingest_wire_bytes_steady": {
+        "median": 53650,
+        "min": 49640,
+        "max": 58778
+      },
+      "ingest_events_steady": {
+        "median": 113,
+        "min": 103,
+        "max": 128
+      },
+      "ingest_requests_total": {
+        "median": 114,
+        "min": 107,
+        "max": 121
+      },
+      "ingest_http_bytes_total": {
+        "median": 70460,
+        "min": 67236,
+        "max": 73917
+      },
+      "ingest_wire_bytes_total": {
+        "median": 127106,
+        "min": 121526,
+        "max": 132871
+      },
+      "ingest_retries": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "ingest_status_503": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bot_joins": {
+        "median": 255,
+        "min": 250,
+        "max": 261
+      },
+      "bot_errors": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bot_kicks": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      }
+    },
+    "analysenet/200": {
+      "runs": 5,
+      "measure_s": {
+        "median": 119.0,
+        "min": 119.0,
+        "max": 120.0
+      },
+      "avg_online": {
+        "median": 194.2,
+        "min": 193.5,
+        "max": 194.4
+      },
+      "tps": {
+        "median": 20.19327731092437,
+        "min": 20.033333333333335,
+        "max": 20.19327731092437
+      },
+      "mspt_mean": {
+        "median": 13.261451518934665,
+        "min": 12.432152725759467,
+        "max": 22.048136439267886
+      },
+      "mspt_p50": {
+        "median": 12.379,
+        "min": 11.694,
+        "max": 20.2565
+      },
+      "mspt_p95": {
+        "median": 19.0268,
+        "min": 16.831900000000005,
+        "max": 37.2553
+      },
+      "mspt_p99": {
+        "median": 25.445700000000002,
+        "min": 22.761740000000003,
+        "max": 52.61202999999998
+      },
+      "mspt_max": {
+        "median": 59.922,
+        "min": 47.977,
+        "max": 91.424
+      },
+      "ticks_over_50ms": {
+        "median": 1,
+        "min": 0,
+        "max": 36
+      },
+      "cpu_cores": {
+        "median": 1.2166284316938514,
+        "min": 1.1462184873949581,
+        "max": 1.66
+      },
+      "main_cpu_cores": {
+        "median": 0.49835202141158474,
+        "min": 0.46394879344537815,
+        "max": 0.70094226575
+      },
+      "alloc_mb_s": {
+        "median": 82.65245176470589,
+        "min": 72.65368289075631,
+        "max": 85.70361559986891
+      },
+      "heap_used_avg_mb": {
+        "median": 1272.0491165619835,
+        "min": 1243.1263422,
+        "max": 1297.6893284
+      },
+      "heap_after_gc_mb": {
+        "median": 559.726008,
+        "min": 556.271704,
+        "max": 562.583328
+      },
+      "gc_count": {
+        "median": 12,
+        "min": 8,
+        "max": 14
+      },
+      "gc_ms": {
+        "median": 233,
+        "min": 203,
+        "max": 380
+      },
+      "threads": {
+        "median": 37,
+        "min": 36,
+        "max": 38
+      },
+      "plugin_threads": {
+        "median": 3,
+        "min": 3,
+        "max": 3
+      },
+      "plugin_thread_cpu_ms_s": {
+        "median": 1.4357464222989722,
+        "min": 1.19277756302521,
+        "max": 1.99138225
+      },
+      "plugin_thread_alloc_mb_s": {
+        "median": 0.05876994957983193,
+        "min": 0.05552786554621848,
+        "max": 0.05933243697478991
+      },
+      "plugin_disk_bytes": {
+        "median": 10575,
+        "min": 10575,
+        "max": 10575
+      },
+      "plugin_disk_files": {
+        "median": 2,
+        "min": 2,
+        "max": 2
+      },
+      "world_bytes": {
+        "median": 20243504,
+        "min": 20057999,
+        "max": 20463556
+      },
+      "ingest_requests_steady": {
+        "median": 21,
+        "min": 20,
+        "max": 21
+      },
+      "ingest_http_bytes_steady": {
+        "median": 40184,
+        "min": 37742,
+        "max": 44793
+      },
+      "ingest_wire_bytes_steady": {
+        "median": 94149,
+        "min": 89644,
+        "max": 99061
+      },
+      "ingest_events_steady": {
+        "median": 116,
+        "min": 106,
+        "max": 131
+      },
+      "ingest_requests_total": {
+        "median": 44,
+        "min": 42,
+        "max": 45
+      },
+      "ingest_http_bytes_total": {
+        "median": 165951,
+        "min": 163073,
+        "max": 169029
+      },
+      "ingest_wire_bytes_total": {
+        "median": 284039,
+        "min": 279625,
+        "max": 287831
+      },
+      "ingest_retries": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "ingest_status_503": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bot_joins": {
+        "median": 255,
+        "min": 250,
+        "max": 260
+      },
+      "bot_errors": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bot_kicks": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      }
+    },
+    "baseline/200": {
+      "runs": 5,
+      "measure_s": {
+        "median": 119.0,
+        "min": 119.0,
+        "max": 120.0
+      },
+      "avg_online": {
+        "median": 194.1,
+        "min": 193.5,
+        "max": 194.5
+      },
+      "tps": {
+        "median": 20.19327731092437,
+        "min": 20.02516687639064,
+        "max": 20.193447003756336
+      },
+      "mspt_mean": {
+        "median": 12.835826050769871,
+        "min": 12.169212234706617,
+        "max": 20.1491873438801
+      },
+      "mspt_p50": {
+        "median": 12.162,
+        "min": 11.489,
+        "max": 17.873
+      },
+      "mspt_p95": {
+        "median": 18.1627,
+        "min": 16.52130000000001,
+        "max": 38.320549999999976
+      },
+      "mspt_p99": {
+        "median": 24.22744,
+        "min": 21.642879999999998,
+        "max": 59.45147999999997
+      },
+      "mspt_max": {
+        "median": 60.594,
+        "min": 36.749,
+        "max": 88.292
+      },
+      "ticks_over_50ms": {
+        "median": 2,
+        "min": 0,
+        "max": 59
+      },
+      "cpu_cores": {
+        "median": 1.1630252100840337,
+        "min": 1.0868158555954253,
+        "max": 1.526651484466256
+      },
+      "main_cpu_cores": {
+        "median": 0.48497995588235293,
+        "min": 0.45686217346364255,
+        "max": 0.6586613703476499
+      },
+      "alloc_mb_s": {
+        "median": 70.55090970512357,
+        "min": 69.09022240523029,
+        "max": 70.72745875630252
+      },
+      "heap_used_avg_mb": {
+        "median": 1270.6706563305786,
+        "min": 1248.3986385333333,
+        "max": 1285.9927023333332
+      },
+      "heap_after_gc_mb": {
+        "median": 553.5082,
+        "min": 552.862496,
+        "max": 556.870552
+      },
+      "gc_count": {
+        "median": 11,
+        "min": 10,
+        "max": 13
+      },
+      "gc_ms": {
+        "median": 238,
+        "min": 183,
+        "max": 265
+      },
+      "threads": {
+        "median": 32,
+        "min": 32,
+        "max": 33
+      },
+      "plugin_threads": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "plugin_thread_cpu_ms_s": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "plugin_thread_alloc_mb_s": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "plugin_disk_bytes": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "plugin_disk_files": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "world_bytes": {
+        "median": 20020267,
+        "min": 19988629,
+        "max": 20256791
+      },
+      "ingest_requests_steady": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "ingest_http_bytes_steady": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "ingest_wire_bytes_steady": {
+        "median": 1540,
+        "min": 1540,
+        "max": 1624
+      },
+      "ingest_events_steady": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "ingest_requests_total": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "ingest_http_bytes_total": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "ingest_wire_bytes_total": {
+        "median": 15603,
+        "min": 15589,
+        "max": 16134
+      },
+      "ingest_retries": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "ingest_status_503": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bot_joins": {
+        "median": 255,
+        "min": 250,
+        "max": 260
+      },
+      "bot_errors": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bot_kicks": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      }
+    },
+    "plan/200": {
+      "runs": 5,
+      "measure_s": {
+        "median": 119.0,
+        "min": 119.0,
+        "max": 120.0
+      },
+      "avg_online": {
+        "median": 194.2,
+        "min": 193.3,
+        "max": 194.4
+      },
+      "tps": {
+        "median": 20.19327731092437,
+        "min": 20.02550063751594,
+        "max": 20.193616699440327
+      },
+      "mspt_mean": {
+        "median": 13.366534748231377,
+        "min": 12.212378277153558,
+        "max": 19.760353724511027
+      },
+      "mspt_p50": {
+        "median": 12.557,
+        "min": 11.458,
+        "max": 17.603
+      },
+      "mspt_p95": {
+        "median": 18.239400000000003,
+        "min": 16.8412,
+        "max": 34.0598
+      },
+      "mspt_p99": {
+        "median": 24.74886,
+        "min": 22.85682,
+        "max": 53.85842000000001
+      },
+      "mspt_max": {
+        "median": 62.141,
+        "min": 55.521,
+        "max": 115.073
+      },
+      "ticks_over_50ms": {
+        "median": 2,
+        "min": 1,
+        "max": 29
+      },
+      "cpu_cores": {
+        "median": 1.2210084033613446,
+        "min": 1.142278556963924,
+        "max": 1.538836460810595
+      },
+      "main_cpu_cores": {
+        "median": 0.5004909019327731,
+        "min": 0.4601584996291574,
+        "max": 0.6501757333254902
+      },
+      "alloc_mb_s": {
+        "median": 72.72594488195539,
+        "min": 69.53663556836612,
+        "max": 83.42258507563025
+      },
+      "heap_used_avg_mb": {
+        "median": 1282.7789398,
+        "min": 1270.7257055206612,
+        "max": 1324.9562741333334
+      },
+      "heap_after_gc_mb": {
+        "median": 561.54872,
+        "min": 556.968208,
+        "max": 566.274272
+      },
+      "gc_count": {
+        "median": 13,
+        "min": 11,
+        "max": 13
+      },
+      "gc_ms": {
+        "median": 245,
+        "min": 228,
+        "max": 322
+      },
+      "threads": {
+        "median": 49,
+        "min": 48,
+        "max": 50
+      },
+      "plugin_threads": {
+        "median": 16,
+        "min": 16,
+        "max": 16
+      },
+      "plugin_thread_cpu_ms_s": {
+        "median": 4.1386770588235295,
+        "min": 4.000525763144078,
+        "max": 5.589145370969504
+      },
+      "plugin_thread_alloc_mb_s": {
+        "median": 0.19649072681283036,
+        "min": 0.1886696078184217,
+        "max": 0.19727579856163072
+      },
+      "plugin_disk_bytes": {
+        "median": 13631100,
+        "min": 13627004,
+        "max": 13647484
+      },
+      "plugin_disk_files": {
+        "median": 7,
+        "min": 7,
+        "max": 7
+      },
+      "world_bytes": {
+        "median": 20071836,
+        "min": 19774962,
+        "max": 20127828
+      },
+      "ingest_requests_steady": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "ingest_http_bytes_steady": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "ingest_wire_bytes_steady": {
+        "median": 1610,
+        "min": 1610,
+        "max": 1694
+      },
+      "ingest_events_steady": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "ingest_requests_total": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "ingest_http_bytes_total": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "ingest_wire_bytes_total": {
+        "median": 16050,
+        "min": 15523,
+        "max": 16116
+      },
+      "ingest_retries": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "ingest_status_503": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bot_joins": {
+        "median": 255,
+        "min": 250,
+        "max": 261
+      },
+      "bot_errors": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bot_kicks": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      }
+    },
+    "playerstats/200": {
+      "runs": 5,
+      "measure_s": {
+        "median": 119.0,
+        "min": 119.0,
+        "max": 119.0
+      },
+      "avg_online": {
+        "median": 194.2,
+        "min": 193.4,
+        "max": 194.4
+      },
+      "tps": {
+        "median": 20.19327731092437,
+        "min": 20.176470588235293,
+        "max": 20.20151091167301
+      },
+      "mspt_mean": {
+        "median": 18.31431086142322,
+        "min": 12.89119267582189,
+        "max": 21.869044564764682
+      },
+      "mspt_p50": {
+        "median": 16.456,
+        "min": 12.235,
+        "max": 17.744
+      },
+      "mspt_p95": {
+        "median": 27.875649999999997,
+        "min": 17.849600000000002,
+        "max": 48.049
+      },
+      "mspt_p99": {
+        "median": 44.209549999999915,
+        "min": 23.4968,
+        "max": 69.788
+      },
+      "mspt_max": {
+        "median": 83.729,
+        "min": 66.165,
+        "max": 140.627
+      },
+      "ticks_over_50ms": {
+        "median": 14,
+        "min": 1,
+        "max": 107
+      },
+      "cpu_cores": {
+        "median": 1.4431092436974788,
+        "min": 1.1826050420168066,
+        "max": 1.5790756302521007
+      },
+      "main_cpu_cores": {
+        "median": 0.6104100834453782,
+        "min": 0.48757878882352945,
+        "max": 0.6728578440336135
+      },
+      "alloc_mb_s": {
+        "median": 72.65429048739496,
+        "min": 72.0096640672269,
+        "max": 84.50638077310924
+      },
+      "heap_used_avg_mb": {
+        "median": 1280.6810169333335,
+        "min": 1265.8830882,
+        "max": 1295.2207203333332
+      },
+      "heap_after_gc_mb": {
+        "median": 560.648336,
+        "min": 558.028456,
+        "max": 561.467
+      },
+      "gc_count": {
+        "median": 11,
+        "min": 10,
+        "max": 14
+      },
+      "gc_ms": {
+        "median": 317,
+        "min": 200,
+        "max": 349
+      },
+      "threads": {
+        "median": 36,
+        "min": 35,
+        "max": 37
+      },
+      "plugin_threads": {
+        "median": 3,
+        "min": 3,
+        "max": 4
+      },
+      "plugin_thread_cpu_ms_s": {
+        "median": 0.37435285714285715,
+        "min": 0.24427042016806724,
+        "max": 0.5480363025210083
+      },
+      "plugin_thread_alloc_mb_s": {
+        "median": 0.0978276974789916,
+        "min": 0.039830789915966384,
+        "max": 0.1484908907563025
+      },
+      "plugin_disk_bytes": {
+        "median": 149247,
+        "min": 149247,
+        "max": 149247
+      },
+      "plugin_disk_files": {
+        "median": 3,
+        "min": 3,
+        "max": 3
+      },
+      "world_bytes": {
+        "median": 19932797,
+        "min": 19880038,
+        "max": 20421784
+      },
+      "ingest_requests_steady": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "ingest_http_bytes_steady": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "ingest_wire_bytes_steady": {
+        "median": 1624,
+        "min": 1540,
+        "max": 1694
+      },
+      "ingest_events_steady": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "ingest_requests_total": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "ingest_http_bytes_total": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "ingest_wire_bytes_total": {
+        "median": 15641,
+        "min": 15595,
+        "max": 16050
+      },
+      "ingest_retries": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "ingest_status_503": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bot_joins": {
+        "median": 255,
+        "min": 249,
+        "max": 261
+      },
+      "bot_errors": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bot_kicks": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      }
+    },
+    "playtime/200": {
+      "runs": 5,
+      "measure_s": {
+        "median": 119.0,
+        "min": 119.0,
+        "max": 119.0
+      },
+      "avg_online": {
+        "median": 194.1,
+        "min": 193.3,
+        "max": 194.5
+      },
+      "tps": {
+        "median": 20.19310762094436,
+        "min": 20.134284585843815,
+        "max": 20.19327731092437
+      },
+      "mspt_mean": {
+        "median": 14.110064502704953,
+        "min": 13.557378434637801,
+        "max": 28.672331803005008
+      },
+      "mspt_p50": {
+        "median": 13.153,
+        "min": 12.694500000000001,
+        "max": 24.5395
+      },
+      "mspt_p95": {
+        "median": 21.006000000000004,
+        "min": 18.830500000000008,
+        "max": 55.728
+      },
+      "mspt_p99": {
+        "median": 30.780500000000004,
+        "min": 27.23103999999998,
+        "max": 91.20490000000011
+      },
+      "mspt_max": {
+        "median": 61.753,
+        "min": 49.725,
+        "max": 173.457
+      },
+      "ticks_over_50ms": {
+        "median": 2,
+        "min": 0,
+        "max": 182
+      },
+      "cpu_cores": {
+        "median": 1.302257964218788,
+        "min": 1.2167226890756302,
+        "max": 1.8572112839387902
+      },
+      "main_cpu_cores": {
+        "median": 0.5340299214292317,
+        "min": 0.5097137072268908,
+        "max": 0.8247133341736623
+      },
+      "alloc_mb_s": {
+        "median": 73.74219502521008,
+        "min": 72.71384363025211,
+        "max": 81.71196941202174
+      },
+      "heap_used_avg_mb": {
+        "median": 1257.9886934,
+        "min": 1248.1441681333336,
+        "max": 1265.64227
+      },
+      "heap_after_gc_mb": {
+        "median": 557.075264,
+        "min": 553.622384,
+        "max": 560.478024
+      },
+      "gc_count": {
+        "median": 12,
+        "min": 11,
+        "max": 14
+      },
+      "gc_ms": {
+        "median": 251,
+        "min": 224,
+        "max": 347
+      },
+      "threads": {
+        "median": 33,
+        "min": 33,
+        "max": 35
+      },
+      "plugin_threads": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "plugin_thread_cpu_ms_s": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "plugin_thread_alloc_mb_s": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "plugin_disk_bytes": {
+        "median": 90671,
+        "min": 89071,
+        "max": 91816
+      },
+      "plugin_disk_files": {
+        "median": 12,
+        "min": 12,
+        "max": 12
+      },
+      "world_bytes": {
+        "median": 19774853,
+        "min": 19679666,
+        "max": 20191169
+      },
+      "ingest_requests_steady": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "ingest_http_bytes_steady": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "ingest_wire_bytes_steady": {
+        "median": 1610,
+        "min": 1540,
+        "max": 1694
+      },
+      "ingest_events_steady": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "ingest_requests_total": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "ingest_http_bytes_total": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "ingest_wire_bytes_total": {
+        "median": 15685,
+        "min": 15673,
+        "max": 16120
+      },
+      "ingest_retries": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "ingest_status_503": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bot_joins": {
+        "median": 255,
+        "min": 250,
+        "max": 262
+      },
+      "bot_errors": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "bot_kicks": {
+        "median": 0,
+        "min": 0,
+        "max": 0
+      }
+    }
+  },
+  "startup": {
+    "analyse": {
+      "first_enable_ms": 30.2676,
+      "first_done_s": 11.398,
+      "restart_enable_ms": {
+        "median": 40.49986,
+        "min": 34.72733,
+        "max": 58.64169
+      },
+      "restart_done_s": {
+        "median": 11.806,
+        "min": 11.392,
+        "max": 12.672
+      },
+      "idle_heap_after_gc_mb": {
+        "median": 221.09448,
+        "min": 220.571712,
+        "max": 221.768136
+      }
+    },
+    "analysenet": {
+      "first_enable_ms": 1051.93275,
+      "first_done_s": 14.856,
+      "restart_enable_ms": {
+        "median": 885.12264,
+        "min": 811.1044,
+        "max": 1120.16206
+      },
+      "restart_done_s": {
+        "median": 12.844,
+        "min": 11.753,
+        "max": 14.201
+      },
+      "idle_heap_after_gc_mb": {
+        "median": 222.870056,
+        "min": 222.328408,
+        "max": 223.07152
+      }
+    },
+    "baseline": {
+      "first_enable_ms": 0.0,
+      "first_done_s": 9.815,
+      "restart_enable_ms": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "restart_done_s": {
+        "median": 10.901,
+        "min": 9.478,
+        "max": 12.87
+      },
+      "idle_heap_after_gc_mb": {
+        "median": 219.92302,
+        "min": 219.547928,
+        "max": 220.040456
+      }
+    },
+    "plan": {
+      "first_enable_ms": 1613.06979,
+      "first_done_s": 15.699,
+      "restart_enable_ms": {
+        "median": 1907.52294,
+        "min": 1884.25643,
+        "max": 1938.41992
+      },
+      "restart_done_s": {
+        "median": 13.048,
+        "min": 12.517,
+        "max": 13.411
+      },
+      "idle_heap_after_gc_mb": {
+        "median": 225.486444,
+        "min": 224.943,
+        "max": 225.93968
+      }
+    },
+    "playerstats": {
+      "first_enable_ms": 382.00905,
+      "first_done_s": 15.34,
+      "restart_enable_ms": {
+        "median": 463.09942,
+        "min": 382.4103,
+        "max": 516.44103
+      },
+      "restart_done_s": {
+        "median": 11.42,
+        "min": 10.331,
+        "max": 12.982
+      },
+      "idle_heap_after_gc_mb": {
+        "median": 224.3025,
+        "min": 223.954224,
+        "max": 225.142256
+      }
+    },
+    "playtime": {
+      "first_enable_ms": 224.23065,
+      "first_done_s": 14.003,
+      "restart_enable_ms": {
+        "median": 203.43501,
+        "min": 186.09561,
+        "max": 287.0995
+      },
+      "restart_done_s": {
+        "median": 13.709,
+        "min": 10.624,
+        "max": 13.924
+      },
+      "idle_heap_after_gc_mb": {
+        "median": 221.522672,
+        "min": 221.352,
+        "max": 222.357616
+      }
+    }
+  },
+  "jar_bytes": {
+    "analyse": 89913,
+    "analysenet": 3945954,
+    "plan": 18904162,
+    "playerstats": 1416791,
+    "playtime": 221268
+  },
+  "vs_baseline": {
+    "analyse/200": {
+      "mspt_mean": {
+        "median": -0.1141911631761996,
+        "min": -2.72013441531419,
+        "max": 6.592581356637535,
+        "runs": 5,
+        "clear": false
+      },
+      "mspt_p95": {
+        "median": 0.7009499999999953,
+        "min": -9.329849999999965,
+        "max": 14.458100000000002,
+        "runs": 5,
+        "clear": false
+      },
+      "cpu_cores": {
+        "median": 0.011680672268907344,
+        "min": -0.15971763461869437,
+        "max": 0.38755347566299014,
+        "runs": 5,
+        "clear": false
+      },
+      "main_cpu_cores": {
+        "median": -0.00900036184873948,
+        "min": -0.08822426829931224,
+        "max": 0.15843986197318294,
+        "runs": 5,
+        "clear": false
+      },
+      "alloc_mb_s": {
+        "median": 1.3395906991730158,
+        "min": 0.9355483697479059,
+        "max": 3.402731174324103,
+        "runs": 5,
+        "clear": true
+      },
+      "heap_after_gc_mb": {
+        "median": 2.3018240000000105,
+        "min": -2.9735999999999194,
+        "max": 4.354944000000046,
+        "runs": 5,
+        "clear": false
+      }
+    },
+    "analysenet/200": {
+      "mspt_mean": {
+        "median": 0.45171535580524314,
+        "min": -3.129352476071576,
+        "max": 4.584882646691636,
+        "runs": 5,
+        "clear": false
+      },
+      "mspt_p95": {
+        "median": -0.5845999999999982,
+        "min": -7.256299999999996,
+        "max": 11.012999999999995,
+        "runs": 5,
+        "clear": false
+      },
+      "cpu_cores": {
+        "median": 0.08023232752490883,
+        "min": -0.19460153414443737,
+        "max": 0.25637742171549904,
+        "runs": 5,
+        "clear": false
+      },
+      "main_cpu_cores": {
+        "median": 0.026836830191490413,
+        "min": -0.09982922320476056,
+        "max": 0.11252234065400446,
+        "runs": 5,
+        "clear": false
+      },
+      "alloc_mb_s": {
+        "median": 12.186707025210083,
+        "min": 1.9560758773645404,
+        "max": 15.420817189798242,
+        "runs": 5,
+        "clear": true
+      },
+      "heap_after_gc_mb": {
+        "median": 6.217807999999991,
+        "min": 1.5831440000000612,
+        "max": 9.718544000000065,
+        "runs": 5,
+        "clear": true
+      }
+    },
+    "plan/200": {
+      "mspt_mean": {
+        "median": -0.6234477736163129,
+        "min": -2.2127807687656613,
+        "max": 7.591141489804411,
+        "runs": 5,
+        "clear": false
+      },
+      "mspt_p95": {
+        "median": -1.0228000000000002,
+        "min": -6.745649999999976,
+        "max": 17.538499999999992,
+        "runs": 5,
+        "clear": false
+      },
+      "cpu_cores": {
+        "median": -0.020746653120109704,
+        "min": -0.12275279464863886,
+        "max": 0.45202060521516985,
+        "runs": 5,
+        "clear": false
+      },
+      "main_cpu_cores": {
+        "median": -0.02482145625319554,
+        "min": -0.06328711471736559,
+        "max": 0.19331355986184762,
+        "runs": 5,
+        "clear": false
+      },
+      "alloc_mb_s": {
+        "median": 1.9984861256528603,
+        "min": -0.018231626788093536,
+        "max": 12.724978062238478,
+        "runs": 5,
+        "clear": false
+      },
+      "heap_after_gc_mb": {
+        "median": 5.647280000000023,
+        "min": 0.09765600000002905,
+        "max": 13.411776000000032,
+        "runs": 5,
+        "clear": true
+      }
+    },
+    "playerstats/200": {
+      "mspt_mean": {
+        "median": 2.746441531419059,
+        "min": -1.4976873438801022,
+        "max": 9.05930840163526,
+        "runs": 5,
+        "clear": false
+      },
+      "mspt_p95": {
+        "median": 6.161300000000011,
+        "min": -10.44489999999998,
+        "max": 29.8863,
+        "runs": 5,
+        "clear": false
+      },
+      "cpu_cores": {
+        "median": 0.09934804568749533,
+        "min": -0.05641173858176751,
+        "max": 0.4426795260831582,
+        "runs": 5,
+        "clear": false
+      },
+      "main_cpu_cores": {
+        "median": 0.04663206679523946,
+        "min": -0.028414160072106065,
+        "max": 0.20134265281351915,
+        "runs": 5,
+        "clear": false
+      },
+      "alloc_mb_s": {
+        "median": 2.185637449942348,
+        "min": 1.2822053109243683,
+        "max": 15.41615836787895,
+        "runs": 5,
+        "clear": true
+      },
+      "heap_after_gc_mb": {
+        "median": 4.909911999999963,
+        "min": 4.596448000000009,
+        "max": 7.785840000000007,
+        "runs": 5,
+        "clear": true
+      }
+    },
+    "playtime/200": {
+      "mspt_mean": {
+        "median": 0.7314007490636705,
+        "min": -2.0104908953663596,
+        "max": 15.862595639875586,
+        "runs": 5,
+        "clear": false
+      },
+      "mspt_p95": {
+        "median": 1.3985000000000092,
+        "min": -5.1503000000000085,
+        "max": 37.5653,
+        "runs": 5,
+        "clear": false
+      },
+      "cpu_cores": {
+        "median": 0.05369747899159649,
+        "min": -0.09628220641334484,
+        "max": 0.7208151797698477,
+        "runs": 5,
+        "clear": false
+      },
+      "main_cpu_cores": {
+        "median": 0.02473375134453787,
+        "min": -0.03921578446526475,
+        "max": 0.353198142953568,
+        "runs": 5,
+        "clear": false
+      },
+      "alloc_mb_s": {
+        "median": 3.0445880118183055,
+        "min": 1.9863848739495893,
+        "max": 11.429171001951076,
+        "runs": 5,
+        "clear": true
+      },
+      "heap_after_gc_mb": {
+        "median": 3.8221439999999802,
+        "min": -3.248167999999964,
+        "max": 6.581512000000089,
+        "runs": 5,
+        "clear": false
+      }
+    }
+  }
+}

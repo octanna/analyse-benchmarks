@@ -1,0 +1,1 @@
+Run on a Fly.io server (AMD EPYC), five plugins in shuffled order.
