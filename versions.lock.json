@@ -9,11 +9,11 @@
   "plugins": {
     "analyse": {
       "name": "Analyse (Paper)",
-      "version": "0.3.2",
-      "source": "https://useanalyse.com/download",
-      "file": "analyse-paper-0.3.2.jar",
+      "version": "0.3.3",
+      "source": "https://www.useanalyse.com/docs/installation",
+      "file": "analyse-paper-0.3.3.jar",
       "url": "https://useanalyse.com/api/download/paper",
-      "sha256": "46593b750c398ad6c96030f8918500e1327e14afaecbab12bf428ba6835d7885",
+      "sha256": "e375d602857f5180a8a8aa9fef7027f4b52b0741401ac395755afbd23f043d39",
       "note": "The download URL always serves the latest release. scripts/pin-analyse.sh re-pins it."
     },
     "analysenet": {

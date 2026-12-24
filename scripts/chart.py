@@ -13,7 +13,9 @@ from pathlib import Path
 BENCH = Path(__file__).resolve().parent.parent
 DIR = Path(sys.argv[1]) if len(sys.argv) > 1 else BENCH / "results" / "latest"
 S = json.loads((DIR / "summary.json").read_text())
-LOCK = json.loads((BENCH / "versions.lock.json").read_text())
+# A results folder can keep its own copy, so later pins do not relabel it.
+LOCK_FILE = DIR / "versions.lock.json"
+LOCK = json.loads((LOCK_FILE if LOCK_FILE.exists() else BENCH / "versions.lock.json").read_text())
 LOAD, ST, JARS = S.get("load", {}), S.get("startup", {}), S.get("jar_bytes", {})
 
 LABEL = {"analyse": "Analyse", "analysenet": "analyse.net", "plan": "Plan",

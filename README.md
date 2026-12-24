@@ -9,7 +9,7 @@ This benchmark is made by the team behind [Analyse](https://useanalyse.com), one
 | Target | Plugin | Version | Where the data goes |
 |---|---|---|---|
 | `baseline` | none | | |
-| `analyse` | [Analyse](https://useanalyse.com/download) | see `versions.lock.json` | Hosted dashboard |
+| `analyse` | [Analyse](https://www.useanalyse.com/docs/installation) | see `versions.lock.json` | Hosted dashboard |
 | `analysenet` | [analyse.net](https://games.analyse.net/downloads) | 2.0.0 | Hosted dashboard |
 | `plan` | [Plan, Player Analytics](https://github.com/plan-player-analytics/Plan) | 5.9 build 3983 | Database and web server on your own server |
 | `playerstats` | [PlayerStats](https://www.spigotmc.org/resources/playerstats.102347/) | 2.5 | Reads vanilla stats, shown in chat |
